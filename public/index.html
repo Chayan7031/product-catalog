@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Product Catalog - Browse our wide selection of quality products">
+    <meta name="keywords" content="products, catalog, shopping, ecommerce">
+    <title>Product Catalog</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Product Catalog</h1>
+        <nav>
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#search">Search</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="search">
+            <form id="search-form">
+                <input type="text" id="search-input" placeholder="Search products..." aria-label="Search products">
+                <input type="number" id="min-price" placeholder="Min Price" aria-label="Minimum price">
+                <input type="number" id="max-price" placeholder="Max Price" aria-label="Maximum price">
+                <select id="stock-filter">
+                    <option value="">All Stock Status</option>
+                    <option value="true">In Stock</option>
+                    <option value="false">Out of Stock</option>
+                </select>
+                <select id="sort-by">
+                    <option value="createdAt">Sort by Date</option>
+                    <option value="name">Sort by Name</option>
+                    <option value="price">Sort by Price</option>
+                </select>
+                <select id="sort-order">
+                    <option value="desc">Descending</option>
+                    <option value="asc">Ascending</option>
+                </select>
+                <button type="submit">Search</button>
+                <button type="button" id="reset-filters">Reset</button>
+            </form>
+        </section>
+
+        <section id="categories">
+            <h2>Categories</h2>
+            <div id="categories-list"></div>
+        </section>
+
+        <section id="products">
+            <div id="products-header">
+                <h2>Products</h2>
+                <div id="products-info"></div>
+            </div>
+            <div id="products-container">
+                <!-- Products will be loaded here -->
+            </div>
+            <div id="pagination">
+                <!-- Pagination controls will be loaded here -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Product Catalog. All rights reserved.</p>
+    </footer>
+
+    <!-- Product Details Modal -->
+    <div id="product-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="modal-product-details"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

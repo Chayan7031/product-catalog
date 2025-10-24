@@ -1,0 +1,25 @@
+{
+  "name": "product-catalog-api",
+  "version": "1.0.0",
+  "description": "RESTful API for managing a product catalog with search, pagination, and MongoDB aggregation",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^7.5.0",
+    "joi": "^17.9.2",
+    "cors": "^2.8.5",
+    "helmet": "^7.0.0",
+    "dotenv": "^16.3.1",
+    "express-rate-limit": "^6.10.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "keywords": ["product", "catalog", "api", "mongodb", "restful"],
+  "author": "SyntecXHub",
+  "license": "MIT"
+}
